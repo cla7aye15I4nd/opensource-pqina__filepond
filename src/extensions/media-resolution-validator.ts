@@ -26,23 +26,79 @@ export interface MediaResolutionValidatorOptions extends CreateValidatorExtensio
     /** Max media resolution. Defaults to `Infinity` */
     maxResolution?: number;
 
+    /** Min aspect ratio. Defaults to `0` */
+    minAspectRatio?: number;
+
+    /** Max aspect ratio. Defaults to `Infinity` */
+    maxAspectRatio?: number;
+
     /**
      * Function used to convert pixels (resolution) to natural resolution. Defaults to `(pixels) => Math.round(pixels / 1000000)`
      */
     toNaturalResolution?: (pixels: number) => string;
+
+    /**
+     * Function used to convert numeric aspect ratio (1.777) to a natural aspect ratio (16:9). Defaults to `(aspectRatio) => `
+     */
+    toNaturalAspectRatio?: (
+        aspectRatio: number,
+        aspectRatioMap: { [ratio: number]: string }
+    ) => string;
+}
+
+const Ratios = <[number, string][]>[
+    [1, '1:1'],
+    [0.5, '1:2'],
+    [16 / 9, '16:9'],
+    [16 / 10, '16:10'],
+    [21 / 9, '21:9'],
+    [3 / 2, '3:2'],
+    [4 / 3, '4:3'],
+    [5 / 4, '5:4'],
+    [1.85, '1.85:1'],
+    [2.39, '2.39:1'],
+];
+
+const AspectRatioMap = Ratios.reduce(
+    (map, [ratio, label]) => {
+        map[ratio] = label;
+        const [a, b] = label.split(':');
+        map[1 / ratio] = `${b}:${a}`;
+        return map;
+    },
+    <{ [ratio: number]: string }>{}
+);
+
+function toNaturalResolution(pixels: number) {
+    return `${Math.round(pixels / 1000000)}`;
+}
+
+function toNaturalAspectRatio(
+    aspectRatio: number,
+    aspectRatioMap: { [ratio: number]: string }
+): string {
+    const label = aspectRatioMap[aspectRatio];
+    if (!label) {
+        if (aspectRatio % 1 == 0) {
+            return `${aspectRatio}:1`;
+        }
+        return aspectRatio.toPrecision(2);
+    }
+    return label;
 }
 
 export const MediaResolutionValidator = createValidatorExtension({
     name: 'MediaResolutionValidator',
     props: {
-        toNaturalResolution: (pixels) => {
-            return `${Math.round(pixels / 1000000)}`;
-        },
+        toNaturalResolution,
+        toNaturalAspectRatio,
     } as MediaResolutionValidatorOptions,
     factory: ({ props, didSetProps }, { updateEntry }) => {
         let hasWidthLimitation = false;
         let hasHeightLimitation = false;
         let hasResolutionLimitation = false;
+        let hasAspectRatioLimitation = false;
+        let hasLimitation = false;
 
         didSetProps(
             ({
@@ -52,10 +108,18 @@ export const MediaResolutionValidator = createValidatorExtension({
                 maxHeight = Infinity,
                 minResolution = 1,
                 maxResolution = Infinity,
+                minAspectRatio = 0,
+                maxAspectRatio = Infinity,
             }: MediaResolutionValidatorOptions) => {
                 hasWidthLimitation = minWidth > 0 || maxWidth < Infinity;
                 hasHeightLimitation = minHeight > 0 || maxHeight < Infinity;
                 hasResolutionLimitation = minResolution > 0 || maxResolution < Infinity;
+                hasAspectRatioLimitation = minAspectRatio > 0 || maxAspectRatio < Infinity;
+                hasLimitation =
+                    hasWidthLimitation ||
+                    hasHeightLimitation ||
+                    hasResolutionLimitation ||
+                    hasAspectRatioLimitation;
             }
         );
 
@@ -69,7 +133,7 @@ export const MediaResolutionValidator = createValidatorExtension({
             const { file } = entry;
 
             // no need to validate
-            if (!hasWidthLimitation && !hasHeightLimitation && !hasResolutionLimitation) {
+            if (!hasLimitation) {
                 return null;
             }
 
@@ -98,17 +162,23 @@ export const MediaResolutionValidator = createValidatorExtension({
                 maxHeight,
                 minResolution,
                 maxResolution,
+                minAspectRatio,
+                maxAspectRatio,
                 toNaturalResolution,
+                toNaturalAspectRatio,
             } = props;
 
             if (hasWidthLimitation && (width < minWidth || width > maxWidth)) {
-                const tooSmall = width < minWidth;
-                const tooLarge = width > maxWidth;
-                const outsideRange = minWidth > 1 && maxWidth < Infinity;
+                const isTooSmall = width < minWidth;
+                const isTooLarge = width > maxWidth;
+                const isOutsideRange = minWidth > 1 && maxWidth < Infinity;
 
-                if (outsideRange) {
+                if (isOutsideRange) {
                     return {
-                        code: 'VALIDATION_MEDIA_WIDTH_RANGE_MISMATCH',
+                        code:
+                            minWidth === maxWidth
+                                ? 'VALIDATION_MEDIA_WIDTH_MISMATCH'
+                                : 'VALIDATION_MEDIA_WIDTH_RANGE_MISMATCH',
                         values: {
                             minWidth,
                             minWidthUnit: 'unitPixels',
@@ -118,14 +188,14 @@ export const MediaResolutionValidator = createValidatorExtension({
                     };
                 }
 
-                if (tooSmall) {
+                if (isTooSmall) {
                     return {
                         code: 'VALIDATION_MEDIA_WIDTH_UNDERFLOW',
                         values: { minWidth, minWidthUnit: 'unitPixels' },
                     };
                 }
 
-                if (tooLarge) {
+                if (isTooLarge) {
                     return {
                         code: 'VALIDATION_MEDIA_WIDTH_OVERFLOW',
                         values: { maxWidth, maxWidthUnit: 'unitPixels' },
@@ -134,13 +204,16 @@ export const MediaResolutionValidator = createValidatorExtension({
             }
 
             if (hasHeightLimitation && (height < minHeight || height > maxHeight)) {
-                const tooSmall = height < minHeight;
-                const tooLarge = height > maxHeight;
-                const outsideRange = minHeight > 1 && maxHeight < Infinity;
+                const isTooSmall = height < minHeight;
+                const isTooLarge = height > maxHeight;
+                const isOutsideRange = minHeight > 1 && maxHeight < Infinity;
 
-                if (outsideRange) {
+                if (isOutsideRange) {
                     return {
-                        code: 'VALIDATION_MEDIA_HEIGHT_RANGE_MISMATCH',
+                        code:
+                            minHeight === maxHeight
+                                ? 'VALIDATION_MEDIA_HEIGHT_MISMATCH'
+                                : 'VALIDATION_MEDIA_HEIGHT_RANGE_MISMATCH',
                         values: {
                             minHeight,
                             minHeightUnit: 'unitPixels',
@@ -150,14 +223,14 @@ export const MediaResolutionValidator = createValidatorExtension({
                     };
                 }
 
-                if (tooSmall) {
+                if (isTooSmall) {
                     return {
                         code: 'VALIDATION_MEDIA_HEIGHT_UNDERFLOW',
                         values: { minHeight, minHeightUnit: 'unitPixels' },
                     };
                 }
 
-                if (tooLarge) {
+                if (isTooLarge) {
                     return {
                         code: 'VALIDATION_MEDIA_HEIGHT_OVERFLOW',
                         values: { maxHeight, maxHeightUnit: 'unitPixels' },
@@ -170,13 +243,16 @@ export const MediaResolutionValidator = createValidatorExtension({
                 hasResolutionLimitation &&
                 (resolution < minResolution || resolution > maxResolution)
             ) {
-                const tooSmall = resolution < minResolution;
-                const tooLarge = resolution > maxResolution;
-                const outsideRange = minResolution > 1 && maxResolution < Infinity;
+                const isTooSmall = resolution < minResolution;
+                const isTooLarge = resolution > maxResolution;
+                const isOutsideRange = minResolution > 1 && maxResolution < Infinity;
 
-                if (outsideRange) {
+                if (isOutsideRange) {
                     return {
-                        code: 'VALIDATION_MEDIA_RESOLUTION_RANGE_MISMATCH',
+                        code:
+                            minResolution === maxResolution
+                                ? 'VALIDATION_MEDIA_RESOLUTION_MISMATCH'
+                                : 'VALIDATION_MEDIA_RESOLUTION_RANGE_MISMATCH',
                         values: {
                             minResolution: toNaturalResolution(minResolution),
                             maxResolution: toNaturalResolution(maxResolution),
@@ -184,17 +260,58 @@ export const MediaResolutionValidator = createValidatorExtension({
                     };
                 }
 
-                if (tooSmall) {
+                if (isTooSmall) {
                     return {
                         code: 'VALIDATION_MEDIA_RESOLUTION_UNDERFLOW',
                         values: { minResolution: toNaturalResolution(minResolution) },
                     };
                 }
 
-                if (tooLarge) {
+                if (isTooLarge) {
                     return {
                         code: 'VALIDATION_MEDIA_RESOLUTION_OVERFLOW',
                         values: { maxResolution: toNaturalResolution(maxResolution) },
+                    };
+                }
+            }
+
+            const aspectRatio = width / height;
+            if (
+                hasAspectRatioLimitation &&
+                (aspectRatio < minAspectRatio || aspectRatio > maxAspectRatio)
+            ) {
+                const isTooSmall = aspectRatio < minAspectRatio;
+                const isTooLarge = aspectRatio > maxAspectRatio;
+                const isOutsideRange = minAspectRatio > 0 && maxAspectRatio < Infinity;
+
+                if (isOutsideRange) {
+                    return {
+                        code:
+                            minAspectRatio === maxAspectRatio
+                                ? 'VALIDATION_MEDIA_ASPECT_RATIO_MISMATCH'
+                                : 'VALIDATION_MEDIA_ASPECT_RATIO_RANGE_MISMATCH',
+                        values: {
+                            minAspectRatio: toNaturalAspectRatio(minAspectRatio, AspectRatioMap),
+                            maxAspectRatio: toNaturalAspectRatio(maxAspectRatio, AspectRatioMap),
+                        },
+                    };
+                }
+
+                if (isTooSmall) {
+                    return {
+                        code: 'VALIDATION_MEDIA_ASPECT_RATIO_UNDERFLOW',
+                        values: {
+                            minAspectRati: toNaturalAspectRatio(minAspectRatio, AspectRatioMap),
+                        },
+                    };
+                }
+
+                if (isTooLarge) {
+                    return {
+                        code: 'VALIDATION_MEDIA_ASPECT_RATIO_OVERFLOW',
+                        values: {
+                            maxAspectRatio: toNaturalAspectRatio(maxAspectRatio, AspectRatioMap),
+                        },
                     };
                 }
             }

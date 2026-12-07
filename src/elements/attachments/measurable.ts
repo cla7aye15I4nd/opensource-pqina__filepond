@@ -93,15 +93,11 @@ function createIntersectionObserver() {
                 return;
             }
 
+            // node has bounds
+            const hasBounds = !(r.x === 0 && r.y === 0 && r.width === 0 && r.height === 0);
+
             // we're probably moving this node (for example when dropping an item and the placeholder moves around) and it just temporarily has no dimensions (it'll regain those before the frame is done, not 100% sure how that works), so let's ignore this update. This prevents items from flickering in and out of view
-            if (
-                nodeVisibility.has(node) &&
-                !entry.isIntersecting &&
-                r.x === 0 &&
-                r.y === 0 &&
-                r.width === 0 &&
-                r.height === 0
-            ) {
+            if (nodeVisibility.has(node) && !entry.isIntersecting && !hasBounds) {
                 return;
             }
 
@@ -124,11 +120,14 @@ function createIntersectionObserver() {
                 return;
             }
 
-            // We use InteractionObserver to measure the first position of the node
-            const bounds = updateNodeBounds(node, r.top, r.right, r.bottom, r.left);
+            // node has bounds, this prevents issues for when the node is invisible
+            if (hasBounds) {
+                // We use InteractionObserver to measure the first position of the node
+                const bounds = updateNodeBounds(node, r.top, r.right, r.bottom, r.left);
 
-            // we've measured this node in sync
-            nodeCallbacks.get(node).onmeasuresync?.(bounds);
+                // we've measured this node in sync
+                nodeCallbacks.get(node).onmeasuresync?.(bounds);
+            }
 
             // so there's also an async measurement
             addedNodes.push(node);

@@ -1,5 +1,12 @@
 # Changelog
 
+## 5.0.6
+
+- Fix issue with reading SVG sizes.
+- Fix `enableParallax` not disabling image overflow.
+- Fix missing media aspect ratio validation in `MediaResolutionValidator`
+- Fix min range and max range values not displaying exact expected value in `MediaResolutionValidator` validation messages.
+
 ## 5.0.5
 
 - Fix issue with mime type validator extension not correctly handling special characters in mime types.

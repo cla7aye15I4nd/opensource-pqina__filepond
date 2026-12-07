@@ -1,6 +1,20 @@
 import type { Size } from './size.js';
 import { sizeCreate } from './size.js';
+import { stringGetMatchSafe } from './string.js';
 import { isImageFile, isVideoFile } from './test.js';
+
+/** Helper to turn DataView into string */
+function getStringFromDataView(view: DataView, length?: number) {
+    const bytes = new Uint8Array(
+        view.buffer,
+        view.byteOffset,
+        length ? Math.min(view.byteLength, length) : view.byteLength
+    );
+    if (!cachedTextDecoder) {
+        cachedTextDecoder = new TextDecoder();
+    }
+    return cachedTextDecoder.decode(bytes);
+}
 
 /**
  * Returns size in width/height of media file or `null` if is not a media file the browser can
@@ -37,12 +51,50 @@ export async function getImageSize(
         size = getSizeFromWEBP(view);
     } else if (isGIF(view)) {
         size = getSizeFromGIF(view);
+    } else if (isSVG(view)) {
+        size = getSizeFromSVG(view);
     } else if (isHEIC(view) || isAVIF(view)) {
         size = getSizeFromBMFF(view);
     }
 
     // fallback to decoding the image and getting the natural width and height
     return size || getImageSizeWithElement(file);
+}
+
+// we cache the decoder so we can re-use it later if needed
+let cachedTextDecoder: TextDecoder;
+const svgRegExp = /<svg(?:\s|\/?>)/i;
+
+/** Tests if the data view is of type SVG */
+function isSVG(view: DataView) {
+    const text = getStringFromDataView(view, 512);
+    return svgRegExp.test(text);
+}
+
+function getSizeFromSVG(view: DataView) {
+    const now = performance.now();
+    const str = getStringFromDataView(view);
+
+    // read from first attributes found
+    let width = parseFloat(stringGetMatchSafe(str, /width=(?:"|')([0-9.]+)/i) ?? '');
+    let height = parseFloat(stringGetMatchSafe(str, /height=(?:"|')([0-9.]+)/i) ?? '');
+
+    // try to get from viewport
+    if (!width || !height) {
+        const [, , w, h] = (stringGetMatchSafe(str, /viewBox=(?:"|')([0-9,. ]+)/i) ?? '')
+            .split(/ |,/)
+            .map((str) => str.trim())
+            .map((str) => parseFloat(str));
+        width = w;
+        height = h;
+    }
+
+    // didn't find a width or height, we'll use default browser size for SVGs
+    if (!width || !height) {
+        return sizeCreate(300, 150);
+    }
+
+    return sizeCreate(Math.round(width), Math.round(height));
 }
 
 /** Tests if data view is of type JPEG */

@@ -45,6 +45,10 @@ export function getRuntimeDefaultLocale() {
     return runtimeDefaultLocale;
 }
 
+export function stringGetMatchSafe(str: string, pattern: RegExp): string | undefined {
+    return str.match(pattern)?.[1];
+}
+
 /** Tests a string against an array of patterns, returns true if a match is found */
 export function stringMatchesAny(str: string, patterns: RegExp[] | readonly never[]) {
     return patterns.find((regex) => regex.test(str));

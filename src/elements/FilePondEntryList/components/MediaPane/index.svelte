@@ -133,10 +133,12 @@
 
     const mediaOverflowScale = $derived(
         mediaReady
-            ? getMathMinOrMaxFunction(mediaObjectFit)(
-                  ((mediaPaneWidth as number) + overflowAmount * 2) / (mediaWidth as number),
-                  ((mediaPaneHeight as number) + overflowAmount * 2) / (mediaHeight as number)
-              ) - (mediaScale as number)
+            ? enableParallax
+                ? getMathMinOrMaxFunction(mediaObjectFit)(
+                      ((mediaPaneWidth as number) + overflowAmount * 2) / (mediaWidth as number),
+                      ((mediaPaneHeight as number) + overflowAmount * 2) / (mediaHeight as number)
+                  ) - (mediaScale as number)
+                : 0
             : null
     );
 
@@ -253,7 +255,7 @@
     style:--_scalar={mediaScalar.current}
     style:--_pan-x={mediaOffsetX === null ? 0 : -1 + mediaOffsetX * 2}
     style:--_pan-y={mediaOffsetY === null ? 0 : -1 + mediaOffsetY * 2}
-    style:--_overflow-amount={`${overflowAmount}px`}
+    style:--_overflow-amount={`${enableParallax ? overflowAmount : 0}px`}
     style:--_overflow-scale={mediaOverflowScale}
     style:--_mask-top={`${mediaMaskCoordinates?.t ?? 0}px`}
     style:--_mask-right={`${mediaMaskCoordinates?.r ?? 0}px`}

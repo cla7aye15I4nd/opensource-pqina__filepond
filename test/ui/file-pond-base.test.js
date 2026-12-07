@@ -86,8 +86,11 @@ test('deletes entry when clicking remove button', async () => {
 
     expect(pond.currentEntries.length).toBe(1);
 
-    // page.getByRole('listitem');
-    await page.getByRole('button', { name: 'Remove' }).click();
+    const removeButton = page.getByRole('button', { name: 'remove' });
 
-    expect(pond.currentEntries.length).toBe(0);
+    await expect.element(removeButton).toBeVisible();
+
+    await removeButton.click();
+
+    await expect.poll(() => pond.currentEntries.length).toBe(0);
 });

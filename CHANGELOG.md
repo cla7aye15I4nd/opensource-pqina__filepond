@@ -2,7 +2,7 @@
 
 ## 5.0.6
 
-- Fix issue with reading SVG sizes.
+- Fix issue with reading SVG sizes and improve size reading performance.
 - Fix `enableParallax` not disabling image overflow.
 - Fix missing media aspect ratio validation in `MediaResolutionValidator`
 - Fix min range and max range values not displaying exact expected value in `MediaResolutionValidator` validation messages.

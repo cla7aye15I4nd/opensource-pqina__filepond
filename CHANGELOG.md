@@ -6,6 +6,8 @@
 - Fix `enableParallax` not disabling image overflow.
 - Fix missing media aspect ratio validation in `MediaResolutionValidator`
 - Fix min range and max range values not displaying exact expected value in `MediaResolutionValidator` validation messages.
+- Fix error thrown when initializing in while not being displayed.
+- Fix animations running when returning from not being displayed.
 
 ## 5.0.5
 

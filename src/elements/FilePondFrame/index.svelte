@@ -7,6 +7,7 @@
     import type { Bounds } from '../../utils/bounds.js';
     import { onDestroy } from 'svelte';
     import { createMotionStateObserver, shouldReduceMotion } from '../common/motionState.svelte.js';
+    import { sizeIsEmpty } from '../../utils/size.js';
 
     let { reducedMotionPreference, springOptions }: FilePondSvelteComponentOptions = $props();
 
@@ -32,6 +33,9 @@
         shouldReduceMotion(motionStateObserver.current, reducedMotionPreference)
     );
 
+    // set this to true to snap rect to target coordinates instead of animate (we want to do this when animating from 0 width/height)
+    let shouldSnapRect = $state(false);
+
     // update spring
     const rootRectSpring = new Spring<Rect | undefined>(undefined, {
         precision: 1,
@@ -44,11 +48,16 @@
         Object.assign(rootRectSpring, springOptions);
     });
     $effect(() => {
-        rootRectSpring.set(rootRect, { instant: reduceMotion });
+        rootRectSpring.set(rootRect, { instant: reduceMotion || shouldSnapRect });
     });
 
     function handleMeasure(bounds: Bounds) {
         const rect = rectFromBounds(bounds);
+
+        // set rect snapping if we received an empty rect
+        requestAnimationFrame(() => {
+            shouldSnapRect = sizeIsEmpty(rect);
+        });
 
         // new root rect
         callbacks.computeRect(rect);

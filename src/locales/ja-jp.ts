@@ -182,6 +182,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         '{{fileMainType}} の幅が無効です。幅は {{minWidth}} 〜 {{maxWidth}} {{maxWidthUnit}} である必要があります。',
 
+    validationMediaWidthMismatch:
+        '{{fileMainType}} の幅が無効です。幅は {{maxWidth}} {{maxWidthUnit}} である必要があります。',
+
     validationMediaWidthUnderflow:
         '{{fileMainType}} が小さすぎます。最小幅は {{minWidth}} {{minWidthUnit}} です。',
     validationMediaWidthOverflow:
@@ -189,6 +192,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         '{{fileMainType}} の高さが無効です。高さは {{minHeight}} 〜 {{maxHeight}} {{maxHeightUnit}} である必要があります。',
+
+    validationMediaHeightMismatch:
+        '{{fileMainType}} の高さが無効です。高さは {{maxHeight}} {{maxHeightUnit}} である必要があります。',
 
     validationMediaHeightUnderflow:
         '{{fileMainType}} が小さすぎます。最小高さは {{minHeight}} {{minHeightUnit}} です。',
@@ -198,11 +204,23 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         '{{fileMainType}} の解像度が無効です。解像度は {{minResolution}}MP 〜 {{maxResolution}}MP の範囲である必要があります。',
 
+    validationMediaResolutionMismatch:
+        '{{fileMainType}} の解像度が無効です。解像度は {{maxResolution}}MP である必要があります。',
+
     validationMediaResolutionUnderflow:
         '{{fileMainType}} の解像度が無効です。最小解像度は {{minResolution}}MP です。',
 
     validationMediaResolutionOverflow:
         '{{fileMainType}} の解像度が無効です。最大解像度は {{maxResolution}}MP です。',
+
+    validationMediaAspectRatioRangeMismatch:
+        '{{fileMainType}} のアスペクト比が無効です。アスペクト比は {{minAspectRatio}} 〜 {{maxAspectRatio}} の範囲である必要があります。',
+    validationMediaAspectRatioMismatch:
+        '{{fileMainType}} のアスペクト比が無効です。アスペクト比は {{maxAspectRatio}} である必要があります。',
+    validationMediaAspectRatioUnderflow:
+        '{{fileMainType}} のアスペクト比が無効です。最小アスペクト比は {{minAspectRatio}} です。',
+    validationMediaAspectRatioOverflow:
+        '{{fileMainType}} のアスペクト比が無効です。最大アスペクト比は {{maxAspectRatio}} です。',
 };
 
 export const validationListCount = {

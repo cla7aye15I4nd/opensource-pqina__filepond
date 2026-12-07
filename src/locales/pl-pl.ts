@@ -183,6 +183,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         'Szerokość {{fileMainType}} jest nieprawidłowa. Szerokość musi mieścić się między {{minWidth}} a {{maxWidth}} {{maxWidthUnit}}.',
 
+    validationMediaWidthMismatch:
+        'Szerokość {{fileMainType}} jest nieprawidłowa. Szerokość musi wynosić {{maxWidth}} {{maxWidthUnit}}.',
+
     validationMediaWidthUnderflow:
         '{{fileMainType}} jest za mały. Minimalna szerokość to {{minWidth}} {{minWidthUnit}}.',
     validationMediaWidthOverflow:
@@ -190,6 +193,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         'Wysokość {{fileMainType}} jest nieprawidłowa. Wysokość musi mieścić się między {{minHeight}} a {{maxHeight}} {{maxHeightUnit}}.',
+
+    validationMediaHeightMismatch:
+        'Wysokość {{fileMainType}} jest nieprawidłowa. Wysokość musi wynosić {{maxHeight}} {{maxHeightUnit}}.',
 
     validationMediaHeightUnderflow:
         '{{fileMainType}} jest za mały. Minimalna wysokość to {{minHeight}} {{minHeightUnit}}.',
@@ -199,10 +205,22 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         'Rozdzielczość jest nieprawidłowa. Musi być między {{minResolution}}MP a {{maxResolution}}MP.',
 
+    validationMediaResolutionMismatch:
+        'Rozdzielczość jest nieprawidłowa. Musi wynosić {{maxResolution}}MP.',
+
     validationMediaResolutionUnderflow:
         'Rozdzielczość jest zbyt niska. Minimum to {{minResolution}}MP.',
     validationMediaResolutionOverflow:
         'Rozdzielczość jest zbyt wysoka. Maksimum to {{maxResolution}}MP.',
+
+    validationMediaAspectRatioRangeMismatch:
+        'Proporcje {{fileMainType}} są nieprawidłowe. Muszą mieścić się między {{minAspectRatio}} a {{maxAspectRatio}}.',
+    validationMediaAspectRatioMismatch:
+        'Proporcje {{fileMainType}} są nieprawidłowe. Muszą wynosić {{maxAspectRatio}}.',
+    validationMediaAspectRatioUnderflow:
+        'Proporcje {{fileMainType}} są nieprawidłowe. Minimalna wartość to {{minAspectRatio}}.',
+    validationMediaAspectRatioOverflow:
+        'Proporcje {{fileMainType}} są nieprawidłowe. Maksymalna wartość to {{maxAspectRatio}}.',
 };
 
 export const validationListCount = {

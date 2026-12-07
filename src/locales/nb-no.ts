@@ -182,6 +182,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         '{{fileMainType}}-bredden er ugyldig. Bredden må være mellom {{minWidth}} og {{maxWidth}} {{maxWidthUnit}}.',
 
+    validationMediaWidthMismatch:
+        '{{fileMainType}}-bredden er ugyldig. Bredden må være {{maxWidth}} {{maxWidthUnit}}.',
+
     validationMediaWidthUnderflow:
         '{{fileMainType}} er for liten. Minimumsbredde er {{minWidth}} {{minWidthUnit}}.',
     validationMediaWidthOverflow:
@@ -189,6 +192,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         '{{fileMainType}}-høyden er ugyldig. Høyden må være mellom {{minHeight}} og {{maxHeight}} {{maxHeightUnit}}.',
+
+    validationMediaHeightMismatch:
+        '{{fileMainType}}-høyden er ugyldig. Høyden må være {{maxHeight}} {{maxHeightUnit}}.',
 
     validationMediaHeightUnderflow:
         '{{fileMainType}} er for liten. Minimumshøyde er {{minHeight}} {{minHeightUnit}}.',
@@ -198,11 +204,23 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         'Oppløsningen til {{fileMainType}} er ugyldig. Den må være mellom {{minResolution}}MP og {{maxResolution}}MP.',
 
+    validationMediaResolutionMismatch:
+        'Oppløsningen til {{fileMainType}} er ugyldig. Den må være {{maxResolution}}MP.',
+
     validationMediaResolutionUnderflow:
         'Oppløsningen til {{fileMainType}} er ugyldig. Minimumsoppløsning er {{minResolution}}MP.',
 
     validationMediaResolutionOverflow:
         'Oppløsningen til {{fileMainType}} er ugyldig. Maksimal oppløsning er {{maxResolution}}MP.',
+
+    validationMediaAspectRatioRangeMismatch:
+        'Sideforholdet til {{fileMainType}} er ugyldig. Det må være mellom {{minAspectRatio}} og {{maxAspectRatio}}.',
+    validationMediaAspectRatioMismatch:
+        'Sideforholdet til {{fileMainType}} er ugyldig. Det må være {{maxAspectRatio}}.',
+    validationMediaAspectRatioUnderflow:
+        'Sideforholdet til {{fileMainType}} er ugyldig. Minimum er {{minAspectRatio}}.',
+    validationMediaAspectRatioOverflow:
+        'Sideforholdet til {{fileMainType}} er ugyldig. Maksimum er {{maxAspectRatio}}.',
 };
 
 export const validationListCount = {

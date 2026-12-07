@@ -182,6 +182,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         'El ancho del {{fileMainType}} no es válido. El ancho debe estar entre {{minWidth}} y {{maxWidth}} {{maxWidthUnit}}.',
 
+    validationMediaWidthMismatch:
+        'El ancho del {{fileMainType}} no es válido. El ancho debe ser {{maxWidth}} {{maxWidthUnit}}.',
+
     validationMediaWidthUnderflow:
         'El {{fileMainType}} es demasiado pequeño. El ancho mínimo es {{minWidth}} {{minWidthUnit}}.',
     validationMediaWidthOverflow:
@@ -189,6 +192,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         'La altura del {{fileMainType}} no es válida. La altura debe estar entre {{minHeight}} y {{maxHeight}} {{maxHeightUnit}}.',
+
+    validationMediaHeightMismatch:
+        'La altura del {{fileMainType}} no es válida. La altura debe ser {{maxHeight}} {{maxHeightUnit}}.',
 
     validationMediaHeightUnderflow:
         'El {{fileMainType}} es demasiado pequeño. La altura mínima es {{minHeight}} {{minHeightUnit}}.',
@@ -198,11 +204,22 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         'La resolución del {{fileMainType}} no es válida. Debe estar entre {{minResolution}}MP y {{maxResolution}}MP.',
 
+    validationMediaResolutionMismatch:
+        'La resolución del {{fileMainType}} no es válida. Debe ser {{maxResolution}}MP.',
+
     validationMediaResolutionUnderflow:
         'La resolución del {{fileMainType}} no es válida. La resolución mínima es {{minResolution}}MP.',
 
     validationMediaResolutionOverflow:
         'La resolución del {{fileMainType}} no es válida. La resolución máxima es {{maxResolution}}MP.',
+    validationMediaAspectRatioRangeMismatch:
+        'La relación de aspecto del {{fileMainType}} no es válida. Debe estar entre {{minAspectRatio}} y {{maxAspectRatio}}.',
+    validationMediaAspectRatioMismatch:
+        'La relación de aspecto del {{fileMainType}} no es válida. Debe ser {{maxAspectRatio}}.',
+    validationMediaAspectRatioUnderflow:
+        'La relación de aspecto del {{fileMainType}} no es válida. La relación mínima es {{minAspectRatio}}.',
+    validationMediaAspectRatioOverflow:
+        'La relación de aspecto del {{fileMainType}} no es válida. La relación máxima es {{maxAspectRatio}}.',
 };
 
 export const validationListCount = {

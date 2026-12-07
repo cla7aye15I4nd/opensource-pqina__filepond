@@ -177,6 +177,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         '{{fileMainType}}宽度无效。宽度必须在 {{minWidth}} 到 {{maxWidth}} {{maxWidthUnit}} 之间。',
 
+    validationMediaWidthMismatch:
+        '{{fileMainType}}宽度无效。宽度必须为 {{maxWidth}} {{maxWidthUnit}}。',
+
     validationMediaWidthUnderflow:
         '{{fileMainType}}过小。最小宽度为 {{minWidth}} {{minWidthUnit}}。',
     validationMediaWidthOverflow:
@@ -184,6 +187,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         '{{fileMainType}}高度无效。高度必须在 {{minHeight}} 到 {{maxHeight}} {{maxHeightUnit}} 之间。',
+
+    validationMediaHeightMismatch:
+        '{{fileMainType}}高度无效。高度必须为 {{maxHeight}} {{maxHeightUnit}}。',
 
     validationMediaHeightUnderflow:
         '{{fileMainType}}过小。最小高度为 {{minHeight}} {{minHeightUnit}}。',
@@ -193,11 +199,23 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         '{{fileMainType}} 的分辨率无效。必须介于 {{minResolution}}MP 和 {{maxResolution}}MP 之间。',
 
+    validationMediaResolutionMismatch:
+        '{{fileMainType}} 的分辨率无效。分辨率必须为 {{maxResolution}}MP。',
+
     validationMediaResolutionUnderflow:
         '{{fileMainType}} 的分辨率无效。最小分辨率为 {{minResolution}}MP。',
 
     validationMediaResolutionOverflow:
         '{{fileMainType}} 的分辨率无效。最大分辨率为 {{maxResolution}}MP。',
+
+    validationMediaAspectRatioRangeMismatch:
+        '{{fileMainType}}的宽高比无效。宽高比必须介于 {{minAspectRatio}} 和 {{maxAspectRatio}} 之间。',
+    validationMediaAspectRatioMismatch:
+        '{{fileMainType}}的宽高比无效。宽高比必须为 {{maxAspectRatio}}。',
+    validationMediaAspectRatioUnderflow:
+        '{{fileMainType}}的宽高比无效。最小宽高比为 {{minAspectRatio}}。',
+    validationMediaAspectRatioOverflow:
+        '{{fileMainType}}的宽高比无效。最大宽高比为 {{maxAspectRatio}}。',
 };
 
 export const validationListCount = {

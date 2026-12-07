@@ -181,6 +181,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         'Die Breite des {{fileMainType}} ist ungültig. Die Breite muss zwischen {{minWidth}} und {{maxWidth}} {{maxWidthUnit}} liegen.',
 
+    validationMediaWidthMismatch:
+        'Die Breite des {{fileMainType}} ist ungültig. Die Breite muss {{maxWidth}} {{maxWidthUnit}} betragen.',
+
     validationMediaWidthUnderflow:
         'Der {{fileMainType}} ist zu klein. Die minimale Breite beträgt {{minWidth}} {{minWidthUnit}}.',
     validationMediaWidthOverflow:
@@ -188,6 +191,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         'Die Höhe des {{fileMainType}} ist ungültig. Die Höhe muss zwischen {{minHeight}} und {{maxHeight}} {{maxHeightUnit}} liegen.',
+
+    validationMediaHeightMismatch:
+        'Die Höhe des {{fileMainType}} ist ungültig. Die Höhe muss {{maxHeight}} {{maxHeightUnit}} betragen.',
 
     validationMediaHeightUnderflow:
         'Der {{fileMainType}} ist zu klein. Die minimale Höhe beträgt {{minHeight}} {{minHeightUnit}}.',
@@ -197,11 +203,22 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         'Die Auflösung des {{fileMainType}} ist ungültig. Die Auflösung muss zwischen {{minResolution}}MP und {{maxResolution}}MP liegen.',
 
+    validationMediaResolutionMismatch:
+        'Die Auflösung des {{fileMainType}} ist ungültig. Die Auflösung muss {{maxResolution}}MP betragen.',
+
     validationMediaResolutionUnderflow:
         'Die Auflösung des {{fileMainType}} ist ungültig. Die minimale Auflösung beträgt {{minResolution}}MP.',
 
     validationMediaResolutionOverflow:
         'Die Auflösung des {{fileMainType}} ist ungültig. Die maximale Auflösung beträgt {{maxResolution}}MP.',
+    validationMediaAspectRatioRangeMismatch:
+        'Das Seitenverhältnis des {{fileMainType}} ist ungültig. Es muss zwischen {{minAspectRatio}} und {{maxAspectRatio}} liegen.',
+    validationMediaAspectRatioMismatch:
+        'Das Seitenverhältnis des {{fileMainType}} ist ungültig. Es muss {{maxAspectRatio}} betragen.',
+    validationMediaAspectRatioUnderflow:
+        'Das Seitenverhältnis des {{fileMainType}} ist ungültig. Das minimale Seitenverhältnis beträgt {{minAspectRatio}}.',
+    validationMediaAspectRatioOverflow:
+        'Das Seitenverhältnis des {{fileMainType}} ist ungültig. Das maximale Seitenverhältnis beträgt {{maxAspectRatio}}.',
 };
 
 export const validationListCount = {

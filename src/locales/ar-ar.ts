@@ -181,22 +181,36 @@ export const validationMediaResolution = {
     validationMediaSizeUnavailable: 'تعذر قراءة حجم الوسائط.',
     validationMediaWidthRangeMismatch:
         'عرض {{fileMainType}} غير صالح. يجب أن يكون العرض بين {{minWidth}} و{{maxWidth}} {{maxWidthUnit}}.',
+    validationMediaWidthMismatch:
+        'عرض {{fileMainType}} غير صالح. يجب أن يكون العرض {{maxWidth}} {{maxWidthUnit}}.',
     validationMediaWidthUnderflow:
         '{{fileMainType}} صغير جدًا. الحد الأدنى للعرض هو {{minWidth}} {{minWidthUnit}}.',
     validationMediaWidthOverflow:
         '{{fileMainType}} كبير جدًا. الحد الأقصى للعرض هو {{maxWidth}} {{maxWidthUnit}}.',
     validationMediaHeightRangeMismatch:
         'ارتفاع {{fileMainType}} غير صالح. يجب أن يكون الارتفاع بين {{minHeight}} و{{maxHeight}} {{maxHeightUnit}}.',
+    validationMediaHeightMismatch:
+        'ارتفاع {{fileMainType}} غير صالح. يجب أن يكون الارتفاع {{maxHeight}} {{maxHeightUnit}}.',
     validationMediaHeightUnderflow:
         '{{fileMainType}} صغير جدًا. الحد الأدنى للارتفاع هو {{minHeight}} {{minHeightUnit}}.',
     validationMediaHeightOverflow:
         '{{fileMainType}} كبير جدًا. الحد الأقصى للارتفاع هو {{maxHeight}} {{maxHeightUnit}}.',
     validationMediaResolutionRangeMismatch:
         'دقة {{fileMainType}} غير صالحة. يجب أن تكون بين {{minResolution}}MP و {{maxResolution}}MP.',
+    validationMediaResolutionMismatch:
+        'دقة {{fileMainType}} غير صالحة. يجب أن تكون الدقة {{maxResolution}}MP.',
     validationMediaResolutionUnderflow:
         'دقة {{fileMainType}} غير صالحة. الحد الأدنى للدقة هو {{minResolution}}MP.',
     validationMediaResolutionOverflow:
         'دقة {{fileMainType}} غير صالحة. الحد الأقصى للدقة هو {{maxResolution}}MP.',
+    validationMediaAspectRatioRangeMismatch:
+        'نسبة أبعاد {{fileMainType}} غير صالحة. يجب أن تكون نسبة الأبعاد بين {{minAspectRatio}} و{{maxAspectRatio}}.',
+    validationMediaAspectRatioMismatch:
+        'نسبة أبعاد {{fileMainType}} غير صالحة. يجب أن تكون نسبة الأبعاد {{maxAspectRatio}}.',
+    validationMediaAspectRatioUnderflow:
+        'نسبة أبعاد {{fileMainType}} غير صالحة. الحد الأدنى لنسبة الأبعاد هو {{minAspectRatio}}.',
+    validationMediaAspectRatioOverflow:
+        'نسبة أبعاد {{fileMainType}} غير صالحة. الحد الأقصى لنسبة الأبعاد هو {{maxAspectRatio}}.',
 };
 
 export const validationListCount = {

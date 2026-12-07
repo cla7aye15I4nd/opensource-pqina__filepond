@@ -183,6 +183,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         '{{fileMainType}}-bredden er ugyldig. Bredden skal være mellem {{minWidth}} og {{maxWidth}} {{maxWidthUnit}}.',
 
+    validationMediaWidthMismatch:
+        '{{fileMainType}}-bredden er ugyldig. Bredden skal være {{maxWidth}} {{maxWidthUnit}}.',
+
     validationMediaWidthUnderflow:
         '{{fileMainType}} er for lille. Minimumsbredde er {{minWidth}} {{minWidthUnit}}.',
     validationMediaWidthOverflow:
@@ -190,6 +193,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         '{{fileMainType}}-højden er ugyldig. Højden skal være mellem {{minHeight}} og {{maxHeight}} {{maxHeightUnit}}.',
+
+    validationMediaHeightMismatch:
+        '{{fileMainType}}-højden er ugyldig. Højden skal være {{maxHeight}} {{maxHeightUnit}}.',
 
     validationMediaHeightUnderflow:
         '{{fileMainType}} er for lille. Minimumshøjde er {{minHeight}} {{minHeightUnit}}.',
@@ -199,11 +205,22 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         '{{fileMainType}} har en ugyldig opløsning. Opløsningen skal være mellem {{minResolution}}MP og {{maxResolution}}MP.',
 
+    validationMediaResolutionMismatch:
+        '{{fileMainType}} har en ugyldig opløsning. Opløsningen skal være {{maxResolution}}MP.',
+
     validationMediaResolutionUnderflow:
         '{{fileMainType}} har en ugyldig opløsning. Minimumsopløsning er {{minResolution}}MP.',
 
     validationMediaResolutionOverflow:
         '{{fileMainType}} har en ugyldig opløsning. Maksimal opløsning er {{maxResolution}}MP.',
+    validationMediaAspectRatioRangeMismatch:
+        '{{fileMainType}} har et ugyldigt billedformat. Billedformatet skal være mellem {{minAspectRatio}} og {{maxAspectRatio}}.',
+    validationMediaAspectRatioMismatch:
+        '{{fileMainType}} har et ugyldigt billedformat. Billedformatet skal være {{maxAspectRatio}}.',
+    validationMediaAspectRatioUnderflow:
+        '{{fileMainType}} har et ugyldigt billedformat. Minimumsbilledformatet er {{minAspectRatio}}.',
+    validationMediaAspectRatioOverflow:
+        '{{fileMainType}} har et ugyldigt billedformat. Maksimumsbilledformatet er {{maxAspectRatio}}.',
 };
 
 export const validationListCount = {

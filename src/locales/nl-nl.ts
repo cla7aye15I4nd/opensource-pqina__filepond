@@ -193,6 +193,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         'De breedte van de {{fileMainType}} is ongeldig. De breedte moet tussen {{minWidth}} en {{maxWidth}} {{maxWidthUnit}} liggen.',
 
+    validationMediaWidthMismatch:
+        'De breedte van de {{fileMainType}} is ongeldig. De breedte moet {{maxWidth}} {{maxWidthUnit}} zijn.',
+
     validationMediaWidthUnderflow:
         'De {{fileMainType}} is te klein. Minimale breedte is {{minWidth}} {{minWidthUnit}}.',
     validationMediaWidthOverflow:
@@ -200,6 +203,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         'De hoogte van de {{fileMainType}} is ongeldig. De hoogte moet tussen {{minHeight}} en {{maxHeight}} {{maxHeightUnit}} liggen.',
+
+    validationMediaHeightMismatch:
+        'De hoogte van de {{fileMainType}} is ongeldig. De hoogte moet {{maxHeight}} {{maxHeightUnit}} zijn.',
 
     validationMediaHeightUnderflow:
         'De {{fileMainType}} is te klein. Minimale hoogte is {{minHeight}} {{minHeightUnit}}.',
@@ -209,11 +215,23 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         'De resolutie van de {{fileMainType}} is ongeldig. De resolutie moet tussen {{minResolution}}MP en {{maxResolution}}MP liggen.',
 
+    validationMediaResolutionMismatch:
+        'De resolutie van de {{fileMainType}} is ongeldig. De resolutie moet {{maxResolution}}MP zijn.',
+
     validationMediaResolutionUnderflow:
         'De resolutie van de {{fileMainType}} is ongeldig. Minimale resolutie is {{minResolution}}MP.',
 
     validationMediaResolutionOverflow:
         'De resolutie van de {{fileMainType}} is ongeldig. Maximale resolutie is {{maxResolution}}MP.',
+
+    validationMediaAspectRatioRangeMismatch:
+        'De beeldverhouding van de {{fileMainType}} is ongeldig. De beeldverhouding moet tussen {{minAspectRatio}} en {{maxAspectRatio}} liggen.',
+    validationMediaAspectRatioMismatch:
+        'De beeldverhouding van de {{fileMainType}} is ongeldig. De beeldverhouding moet {{maxAspectRatio}} zijn.',
+    validationMediaAspectRatioUnderflow:
+        'De beeldverhouding van de {{fileMainType}} is ongeldig. De minimale beeldverhouding is {{minAspectRatio}}.',
+    validationMediaAspectRatioOverflow:
+        'De beeldverhouding van de {{fileMainType}} is ongeldig. De maximale beeldverhouding is {{maxAspectRatio}}.',
 };
 
 export const validationListCount = {

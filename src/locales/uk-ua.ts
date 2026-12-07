@@ -183,6 +183,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         'Ширина {{fileMainType}} недійсна. Ширина має бути від {{minWidth}} до {{maxWidth}} {{maxWidthUnit}}.',
 
+    validationMediaWidthMismatch:
+        'Ширина {{fileMainType}} недійсна. Ширина має становити {{maxWidth}} {{maxWidthUnit}}.',
+
     validationMediaWidthUnderflow:
         '{{fileMainType}} замалий. Мінімальна ширина: {{minWidth}} {{minWidthUnit}}.',
     validationMediaWidthOverflow:
@@ -190,6 +193,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         'Висота {{fileMainType}} недійсна. Висота має бути від {{minHeight}} до {{maxHeight}} {{maxHeightUnit}}.',
+
+    validationMediaHeightMismatch:
+        'Висота {{fileMainType}} недійсна. Висота має становити {{maxHeight}} {{maxHeightUnit}}.',
 
     validationMediaHeightUnderflow:
         '{{fileMainType}} замалий. Мінімальна висота: {{minHeight}} {{minHeightUnit}}.',
@@ -199,10 +205,22 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         'Недійсна роздільна здатність. Має бути від {{minResolution}}MP до {{maxResolution}}MP.',
 
+    validationMediaResolutionMismatch:
+        'Недійсна роздільна здатність. Вона має становити {{maxResolution}}MP.',
+
     validationMediaResolutionUnderflow:
         'Роздільна здатність надто низька. Мінімум {{minResolution}}MP.',
     validationMediaResolutionOverflow:
         'Роздільна здатність надто висока. Максимум {{maxResolution}}MP.',
+
+    validationMediaAspectRatioRangeMismatch:
+        'Співвідношення сторін {{fileMainType}} недійсне. Воно має бути від {{minAspectRatio}} до {{maxAspectRatio}}.',
+    validationMediaAspectRatioMismatch:
+        'Співвідношення сторін {{fileMainType}} недійсне. Воно має становити {{maxAspectRatio}}.',
+    validationMediaAspectRatioUnderflow:
+        'Співвідношення сторін {{fileMainType}} недійсне. Мінімальне співвідношення сторін: {{minAspectRatio}}.',
+    validationMediaAspectRatioOverflow:
+        'Співвідношення сторін {{fileMainType}} недійсне. Максимальне співвідношення сторін: {{maxAspectRatio}}.',
 };
 
 export const validationListCount = {

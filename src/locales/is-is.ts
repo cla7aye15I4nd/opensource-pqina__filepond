@@ -183,6 +183,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         'Breidd {{fileMainType}} er ógild. Breidd þarf að vera á milli {{minWidth}} og {{maxWidth}} {{maxWidthUnit}}.',
 
+    validationMediaWidthMismatch:
+        'Breidd {{fileMainType}} er ógild. Breidd þarf að vera {{maxWidth}} {{maxWidthUnit}}.',
+
     validationMediaWidthUnderflow:
         '{{fileMainType}} er of lítil. Lágmarksbreidd er {{minWidth}} {{minWidthUnit}}.',
     validationMediaWidthOverflow:
@@ -190,6 +193,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         'Hæð {{fileMainType}} er ógild. Hæð þarf að vera á milli {{minHeight}} og {{maxHeight}} {{maxHeightUnit}}.',
+
+    validationMediaHeightMismatch:
+        'Hæð {{fileMainType}} er ógild. Hæð þarf að vera {{maxHeight}} {{maxHeightUnit}}.',
 
     validationMediaHeightUnderflow:
         '{{fileMainType}} er of lítil. Lágmarkshæð er {{minHeight}} {{minHeightUnit}}.',
@@ -199,8 +205,20 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         'Upplausn er ógild. Hún þarf að vera á milli {{minResolution}}MP og {{maxResolution}}MP.',
 
+    validationMediaResolutionMismatch:
+        'Upplausn {{fileMainType}} er ógild. Hún þarf að vera {{maxResolution}}MP.',
+
     validationMediaResolutionUnderflow: 'Upplausn er of lág. Lágmark {{minResolution}}MP.',
     validationMediaResolutionOverflow: 'Upplausn er of há. Hámark {{maxResolution}}MP.',
+
+    validationMediaAspectRatioRangeMismatch:
+        'Hlutfall breiddar og hæðar {{fileMainType}} er ógilt. Það þarf að vera á milli {{minAspectRatio}} og {{maxAspectRatio}}.',
+    validationMediaAspectRatioMismatch:
+        'Hlutfall breiddar og hæðar {{fileMainType}} er ógilt. Það þarf að vera {{maxAspectRatio}}.',
+    validationMediaAspectRatioUnderflow:
+        'Hlutfall breiddar og hæðar {{fileMainType}} er ógilt. Lágmark er {{minAspectRatio}}.',
+    validationMediaAspectRatioOverflow:
+        'Hlutfall breiddar og hæðar {{fileMainType}} er ógilt. Hámark er {{maxAspectRatio}}.',
 };
 
 export const validationListCount = {

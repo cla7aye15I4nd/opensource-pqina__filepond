@@ -183,6 +183,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         'Chiều rộng của {{fileMainType}} không hợp lệ. Chiều rộng phải nằm trong khoảng từ {{minWidth}} đến {{maxWidth}} {{maxWidthUnit}}.',
 
+    validationMediaWidthMismatch:
+        'Chiều rộng của {{fileMainType}} không hợp lệ. Chiều rộng phải là {{maxWidth}} {{maxWidthUnit}}.',
+
     validationMediaWidthUnderflow:
         '{{fileMainType}} quá nhỏ. Chiều rộng tối thiểu là {{minWidth}} {{minWidthUnit}}.',
     validationMediaWidthOverflow:
@@ -190,6 +193,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         'Chiều cao của {{fileMainType}} không hợp lệ. Chiều cao phải nằm trong khoảng từ {{minHeight}} đến {{maxHeight}} {{maxHeightUnit}}.',
+
+    validationMediaHeightMismatch:
+        'Chiều cao của {{fileMainType}} không hợp lệ. Chiều cao phải là {{maxHeight}} {{maxHeightUnit}}.',
 
     validationMediaHeightUnderflow:
         '{{fileMainType}} quá nhỏ. Chiều cao tối thiểu là {{minHeight}} {{minHeightUnit}}.',
@@ -199,8 +205,19 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         'Độ phân giải không hợp lệ. Cần trong khoảng {{minResolution}}MP đến {{maxResolution}}MP.',
 
+    validationMediaResolutionMismatch: 'Độ phân giải không hợp lệ. Phải là {{maxResolution}}MP.',
+
     validationMediaResolutionUnderflow: 'Độ phân giải quá thấp. Tối thiểu {{minResolution}}MP.',
     validationMediaResolutionOverflow: 'Độ phân giải quá cao. Tối đa {{maxResolution}}MP.',
+
+    validationMediaAspectRatioRangeMismatch:
+        'Tỷ lệ khung hình của {{fileMainType}} không hợp lệ. Tỷ lệ phải nằm trong khoảng từ {{minAspectRatio}} đến {{maxAspectRatio}}.',
+    validationMediaAspectRatioMismatch:
+        'Tỷ lệ khung hình của {{fileMainType}} không hợp lệ. Tỷ lệ phải là {{maxAspectRatio}}.',
+    validationMediaAspectRatioUnderflow:
+        'Tỷ lệ khung hình của {{fileMainType}} không hợp lệ. Tỷ lệ tối thiểu là {{minAspectRatio}}.',
+    validationMediaAspectRatioOverflow:
+        'Tỷ lệ khung hình của {{fileMainType}} không hợp lệ. Tỷ lệ tối đa là {{maxAspectRatio}}.',
 };
 
 export const validationListCount = {

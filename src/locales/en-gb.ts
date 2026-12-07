@@ -182,22 +182,36 @@ export const validationMediaResolution = {
     validationMediaSizeUnavailable: 'Failed to read media size.',
     validationMediaWidthRangeMismatch:
         'The {{fileMainType}} width is invalid. Width must be between {{minWidth}} and {{maxWidth}} {{maxWidthUnit}}.',
+    validationMediaWidthMismatch:
+        'The {{fileMainType}} width is invalid. Width must be {{maxWidth}} {{maxWidthUnit}}.',
     validationMediaWidthUnderflow:
         'The {{fileMainType}} is too small. Minimum width is {{minWidth}} {{minWidthUnit}}.',
     validationMediaWidthOverflow:
         'The {{fileMainType}} is too large. Maximum width is {{maxWidth}} {{maxWidthUnit}}.',
     validationMediaHeightRangeMismatch:
         'The {{fileMainType}} height is invalid. Height must be between {{minHeight}} and {{maxHeight}} {{maxHeightUnit}}.',
+    validationMediaHeightMismatch:
+        'The {{fileMainType}} height is invalid. Height must be {{maxHeight}} {{maxHeightUnit}}.',
     validationMediaHeightUnderflow:
         'The {{fileMainType}} is too small. Minimum height is {{minHeight}} {{minHeightUnit}}.',
     validationMediaHeightOverflow:
         'The {{fileMainType}} is too large. Maximum height is {{maxHeight}} {{maxHeightUnit}}.',
     validationMediaResolutionRangeMismatch:
         'The {{fileMainType}} resolution is invalid. Resolution must be between {{minResolution}}MP and {{maxResolution}}MP.',
+    validationMediaResolutionMismatch:
+        'The {{fileMainType}} resolution is invalid. Resolution must be {{maxResolution}}MP.',
     validationMediaResolutionUnderflow:
         'The {{fileMainType}} resolution is invalid. Minimum resolution is {{minResolution}}MP.',
     validationMediaResolutionOverflow:
         'The {{fileMainType}} resolution is invalid. Maximum resolution is {{maxResolution}}MP.',
+    validationMediaAspectRatioRangeMismatch:
+        'The {{fileMainType}} aspect ratio is invalid. Aspect ratio must be between {{minAspectRatio}} and {{maxAspectRatio}}.',
+    validationMediaAspectRatioMismatch:
+        'The {{fileMainType}} aspect ratio is invalid. Aspect ratio must be  {{maxAspectRatio}}.',
+    validationMediaAspectRatioUnderflow:
+        'The {{fileMainType}} aspect ratio is invalid. Minimum aspect ratio is {{minAspectRatio}}.',
+    validationMediaAspectRatioOverflow:
+        'The {{fileMainType}} aspect ratio is invalid. Maximum aspect ratio is {{maxAspectRatio}}.',
 };
 
 export const validationListCount = {

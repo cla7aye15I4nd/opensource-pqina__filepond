@@ -183,6 +183,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         'La largeur du {{fileMainType}} est invalide. Elle doit être comprise entre {{minWidth}} et {{maxWidth}} {{maxWidthUnit}}.',
 
+    validationMediaWidthMismatch:
+        'La largeur du {{fileMainType}} est invalide. Elle doit être de {{maxWidth}} {{maxWidthUnit}}.',
+
     validationMediaWidthUnderflow:
         'Le {{fileMainType}} est trop petit. La largeur minimale est de {{minWidth}} {{minWidthUnit}}.',
     validationMediaWidthOverflow:
@@ -190,6 +193,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         'La hauteur du {{fileMainType}} est invalide. Elle doit être comprise entre {{minHeight}} et {{maxHeight}} {{maxHeightUnit}}.',
+
+    validationMediaHeightMismatch:
+        'La hauteur du {{fileMainType}} est invalide. Elle doit être de {{maxHeight}} {{maxHeightUnit}}.',
 
     validationMediaHeightUnderflow:
         'Le {{fileMainType}} est trop petit. La hauteur minimale est de {{minHeight}} {{minHeightUnit}}.',
@@ -199,11 +205,23 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         'La résolution du {{fileMainType}} est invalide. Elle doit être comprise entre {{minResolution}}MP et {{maxResolution}}MP.',
 
+    validationMediaResolutionMismatch:
+        'La résolution du {{fileMainType}} est invalide. Elle doit être de {{maxResolution}}MP.',
+
     validationMediaResolutionUnderflow:
         'La résolution du {{fileMainType}} est invalide. La résolution minimale est {{minResolution}}MP.',
 
     validationMediaResolutionOverflow:
         'La résolution du {{fileMainType}} est invalide. La résolution maximale est {{maxResolution}}MP.',
+
+    validationMediaAspectRatioRangeMismatch:
+        'Le rapport largeur/hauteur du {{fileMainType}} est invalide. Il doit être compris entre {{minAspectRatio}} et {{maxAspectRatio}}.',
+    validationMediaAspectRatioMismatch:
+        'Le rapport largeur/hauteur du {{fileMainType}} est invalide. Il doit être de {{maxAspectRatio}}.',
+    validationMediaAspectRatioUnderflow:
+        'Le rapport largeur/hauteur du {{fileMainType}} est invalide. Le minimum est de {{minAspectRatio}}.',
+    validationMediaAspectRatioOverflow:
+        'Le rapport largeur/hauteur du {{fileMainType}} est invalide. Le maximum est de {{maxAspectRatio}}.',
 };
 
 export const validationListCount = {

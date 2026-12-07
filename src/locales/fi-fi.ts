@@ -184,6 +184,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         '{{fileMainType}}n leveys ei kelpaa. Leveyden on oltava välillä {{minWidth}} ja {{maxWidth}} {{maxWidthUnit}}.',
 
+    validationMediaWidthMismatch:
+        '{{fileMainType}}n leveys ei kelpaa. Leveyden on oltava {{maxWidth}} {{maxWidthUnit}}.',
+
     validationMediaWidthUnderflow:
         '{{fileMainType}} on liian pieni. Vähimmäisleveys on {{minWidth}} {{minWidthUnit}}.',
     validationMediaWidthOverflow:
@@ -191,6 +194,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         '{{fileMainType}}n korkeus ei kelpaa. Korkeuden on oltava välillä {{minHeight}} ja {{maxHeight}} {{maxHeightUnit}}.',
+
+    validationMediaHeightMismatch:
+        '{{fileMainType}}n korkeus ei kelpaa. Korkeuden on oltava {{maxHeight}} {{maxHeightUnit}}.',
 
     validationMediaHeightUnderflow:
         '{{fileMainType}} on liian pieni. Vähimmäiskorkeus on {{minHeight}} {{minHeightUnit}}.',
@@ -200,8 +206,19 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         'Tarkkuus on virheellinen. Sen tulee olla {{minResolution}}–{{maxResolution}} MP.',
 
+    validationMediaResolutionMismatch:
+        '{{fileMainType}}n tarkkuus on virheellinen. Tarkkuuden on oltava {{maxResolution}}MP.',
+
     validationMediaResolutionUnderflow: 'Tarkkuus on liian pieni. Vähintään {{minResolution}} MP.',
     validationMediaResolutionOverflow: 'Tarkkuus on liian suuri. Enintään {{maxResolution}} MP.',
+    validationMediaAspectRatioRangeMismatch:
+        '{{fileMainType}}n kuvasuhde on virheellinen. Kuvasuhteen on oltava välillä {{minAspectRatio}}–{{maxAspectRatio}}.',
+    validationMediaAspectRatioMismatch:
+        '{{fileMainType}}n kuvasuhde on virheellinen. Kuvasuhteen on oltava {{maxAspectRatio}}.',
+    validationMediaAspectRatioUnderflow:
+        '{{fileMainType}}n kuvasuhde on virheellinen. Vähimmäiskuvasuhde on {{minAspectRatio}}.',
+    validationMediaAspectRatioOverflow:
+        '{{fileMainType}}n kuvasuhde on virheellinen. Enimmäiskuvasuhde on {{maxAspectRatio}}.',
 };
 
 export const validationListCount = {

@@ -185,6 +185,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         'A(z) {{fileMainType}} szélessége érvénytelen. A szélességnek {{minWidth}} és {{maxWidth}} {{maxWidthUnit}} között kell lennie.',
 
+    validationMediaWidthMismatch:
+        'A(z) {{fileMainType}} szélessége érvénytelen. A szélességnek {{maxWidth}} {{maxWidthUnit}} értékűnek kell lennie.',
+
     validationMediaWidthUnderflow:
         'A(z) {{fileMainType}} túl kicsi. A minimális szélesség {{minWidth}} {{minWidthUnit}}.',
     validationMediaWidthOverflow:
@@ -192,6 +195,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         'A(z) {{fileMainType}} magassága érvénytelen. A magasságnak {{minHeight}} és {{maxHeight}} {{maxHeightUnit}} között kell lennie.',
+
+    validationMediaHeightMismatch:
+        'A(z) {{fileMainType}} magassága érvénytelen. A magasságnak {{maxHeight}} {{maxHeightUnit}} értékűnek kell lennie.',
 
     validationMediaHeightUnderflow:
         'A(z) {{fileMainType}} túl kicsi. A minimális magasság {{minHeight}} {{minHeightUnit}}.',
@@ -201,8 +207,20 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         'A felbontás érvénytelen. {{minResolution}}–{{maxResolution}} MP között kell lennie.',
 
+    validationMediaResolutionMismatch:
+        'A(z) {{fileMainType}} felbontása érvénytelen. Pontosan {{maxResolution}} MP-nek kell lennie.',
+
     validationMediaResolutionUnderflow: 'A felbontás túl alacsony. Minimum: {{minResolution}} MP.',
     validationMediaResolutionOverflow: 'A felbontás túl magas. Maximum: {{maxResolution}} MP.',
+
+    validationMediaAspectRatioRangeMismatch:
+        'A(z) {{fileMainType}} képaránya érvénytelen. A képaránynak {{minAspectRatio}} és {{maxAspectRatio}} között kell lennie.',
+    validationMediaAspectRatioMismatch:
+        'A(z) {{fileMainType}} képaránya érvénytelen. A képaránynak {{maxAspectRatio}} értékűnek kell lennie.',
+    validationMediaAspectRatioUnderflow:
+        'A(z) {{fileMainType}} képaránya érvénytelen. A minimális képarány {{minAspectRatio}}.',
+    validationMediaAspectRatioOverflow:
+        'A(z) {{fileMainType}} képaránya érvénytelen. A maximális képarány {{maxAspectRatio}}.',
 };
 
 export const validationListCount = {

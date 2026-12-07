@@ -183,6 +183,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         'Το πλάτος του {{fileMainType}} δεν είναι έγκυρο. Το πλάτος πρέπει να είναι μεταξύ {{minWidth}} και {{maxWidth}} {{maxWidthUnit}}.',
 
+    validationMediaWidthMismatch:
+        'Το πλάτος του {{fileMainType}} δεν είναι έγκυρο. Το πλάτος πρέπει να είναι {{maxWidth}} {{maxWidthUnit}}.',
+
     validationMediaWidthUnderflow:
         'Το {{fileMainType}} είναι πολύ μικρό. Το ελάχιστο πλάτος είναι {{minWidth}} {{minWidthUnit}}.',
     validationMediaWidthOverflow:
@@ -190,6 +193,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         'Το ύψος του {{fileMainType}} δεν είναι έγκυρο. Το ύψος πρέπει να είναι μεταξύ {{minHeight}} και {{maxHeight}} {{maxHeightUnit}}.',
+
+    validationMediaHeightMismatch:
+        'Το ύψος του {{fileMainType}} δεν είναι έγκυρο. Το ύψος πρέπει να είναι {{maxHeight}} {{maxHeightUnit}}.',
 
     validationMediaHeightUnderflow:
         'Το {{fileMainType}} είναι πολύ μικρό. Το ελάχιστο ύψος είναι {{minHeight}} {{minHeightUnit}}.',
@@ -199,9 +205,20 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         'Η ανάλυση δεν είναι έγκυρη. Πρέπει να είναι μεταξύ {{minResolution}}MP και {{maxResolution}}MP.',
 
+    validationMediaResolutionMismatch:
+        'Η ανάλυση του {{fileMainType}} δεν είναι έγκυρη. Πρέπει να είναι {{maxResolution}}MP.',
+
     validationMediaResolutionUnderflow:
         'Η ανάλυση είναι πολύ χαμηλή. Ελάχιστο {{minResolution}}MP.',
     validationMediaResolutionOverflow: 'Η ανάλυση είναι πολύ υψηλή. Μέγιστο {{maxResolution}}MP.',
+    validationMediaAspectRatioRangeMismatch:
+        'Η αναλογία διαστάσεων του {{fileMainType}} δεν είναι έγκυρη. Πρέπει να είναι μεταξύ {{minAspectRatio}} και {{maxAspectRatio}}.',
+    validationMediaAspectRatioMismatch:
+        'Η αναλογία διαστάσεων του {{fileMainType}} δεν είναι έγκυρη. Πρέπει να είναι {{maxAspectRatio}}.',
+    validationMediaAspectRatioUnderflow:
+        'Η αναλογία διαστάσεων του {{fileMainType}} δεν είναι έγκυρη. Η ελάχιστη αναλογία είναι {{minAspectRatio}}.',
+    validationMediaAspectRatioOverflow:
+        'Η αναλογία διαστάσεων του {{fileMainType}} δεν είναι έγκυρη. Η μέγιστη αναλογία είναι {{maxAspectRatio}}.',
 };
 
 export const validationListCount = {

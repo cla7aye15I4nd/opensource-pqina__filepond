@@ -182,6 +182,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         '{{fileMainType}}-bredden är ogiltig. Bredden måste vara mellan {{minWidth}} och {{maxWidth}} {{maxWidthUnit}}.',
 
+    validationMediaWidthMismatch:
+        '{{fileMainType}}-bredden är ogiltig. Bredden måste vara {{maxWidth}} {{maxWidthUnit}}.',
+
     validationMediaWidthUnderflow:
         '{{fileMainType}} är för liten. Minsta bredd är {{minWidth}} {{minWidthUnit}}.',
     validationMediaWidthOverflow:
@@ -189,6 +192,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         '{{fileMainType}}-höjden är ogiltig. Höjden måste vara mellan {{minHeight}} och {{maxHeight}} {{maxHeightUnit}}.',
+
+    validationMediaHeightMismatch:
+        '{{fileMainType}}-höjden är ogiltig. Höjden måste vara {{maxHeight}} {{maxHeightUnit}}.',
 
     validationMediaHeightUnderflow:
         '{{fileMainType}} är för liten. Minsta höjd är {{minHeight}} {{minHeightUnit}}.',
@@ -198,11 +204,23 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         '{{fileMainType}} har ogiltig upplösning. Den måste vara mellan {{minResolution}}MP och {{maxResolution}}MP.',
 
+    validationMediaResolutionMismatch:
+        '{{fileMainType}} har ogiltig upplösning. Upplösningen måste vara {{maxResolution}}MP.',
+
     validationMediaResolutionUnderflow:
         '{{fileMainType}} har ogiltig upplösning. Minsta upplösning är {{minResolution}}MP.',
 
     validationMediaResolutionOverflow:
         '{{fileMainType}} har ogiltig upplösning. Största upplösning är {{maxResolution}}MP.',
+
+    validationMediaAspectRatioRangeMismatch:
+        '{{fileMainType}} har ogiltigt bildförhållande. Bildförhållandet måste vara mellan {{minAspectRatio}} och {{maxAspectRatio}}.',
+    validationMediaAspectRatioMismatch:
+        '{{fileMainType}} har ogiltigt bildförhållande. Bildförhållandet måste vara {{maxAspectRatio}}.',
+    validationMediaAspectRatioUnderflow:
+        '{{fileMainType}} har ogiltigt bildförhållande. Minsta bildförhållande är {{minAspectRatio}}.',
+    validationMediaAspectRatioOverflow:
+        '{{fileMainType}} har ogiltigt bildförhållande. Största bildförhållande är {{maxAspectRatio}}.',
 };
 
 export const validationListCount = {

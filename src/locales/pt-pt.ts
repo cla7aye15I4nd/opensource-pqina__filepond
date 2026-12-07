@@ -183,6 +183,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         'A largura do {{fileMainType}} é inválida. A largura deve estar entre {{minWidth}} e {{maxWidth}} {{maxWidthUnit}}.',
 
+    validationMediaWidthMismatch:
+        'A largura do {{fileMainType}} é inválida. A largura deve ser {{maxWidth}} {{maxWidthUnit}}.',
+
     validationMediaWidthUnderflow:
         'O {{fileMainType}} é demasiado pequeno. A largura mínima é {{minWidth}} {{minWidthUnit}}.',
     validationMediaWidthOverflow:
@@ -190,6 +193,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         'A altura do {{fileMainType}} é inválida. A altura deve estar entre {{minHeight}} e {{maxHeight}} {{maxHeightUnit}}.',
+
+    validationMediaHeightMismatch:
+        'A altura do {{fileMainType}} é inválida. A altura deve ser {{maxHeight}} {{maxHeightUnit}}.',
 
     validationMediaHeightUnderflow:
         'O {{fileMainType}} é demasiado pequeno. A altura mínima é {{minHeight}} {{minHeightUnit}}.',
@@ -199,11 +205,23 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         'A resolução do {{fileMainType}} é inválida. Deve estar entre {{minResolution}}MP e {{maxResolution}}MP.',
 
+    validationMediaResolutionMismatch:
+        'A resolução do {{fileMainType}} é inválida. Deve ser {{maxResolution}}MP.',
+
     validationMediaResolutionUnderflow:
         'A resolução do {{fileMainType}} é inválida. A resolução mínima é {{minResolution}}MP.',
 
     validationMediaResolutionOverflow:
         'A resolução do {{fileMainType}} é inválida. A resolução máxima é {{maxResolution}}MP.',
+
+    validationMediaAspectRatioRangeMismatch:
+        'A proporção do {{fileMainType}} é inválida. Deve estar entre {{minAspectRatio}} e {{maxAspectRatio}}.',
+    validationMediaAspectRatioMismatch:
+        'A proporção do {{fileMainType}} é inválida. Deve ser {{maxAspectRatio}}.',
+    validationMediaAspectRatioUnderflow:
+        'A proporção do {{fileMainType}} é inválida. A proporção mínima é {{minAspectRatio}}.',
+    validationMediaAspectRatioOverflow:
+        'A proporção do {{fileMainType}} é inválida. A proporção máxima é {{maxAspectRatio}}.',
 };
 
 export const validationListCount = {

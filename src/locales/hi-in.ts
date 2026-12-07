@@ -182,6 +182,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         '{{fileMainType}} की चौड़ाई अमान्य है। चौड़ाई {{minWidth}} और {{maxWidth}} {{maxWidthUnit}} के बीच होनी चाहिए।',
 
+    validationMediaWidthMismatch:
+        '{{fileMainType}} की चौड़ाई अमान्य है। चौड़ाई {{maxWidth}} {{maxWidthUnit}} होनी चाहिए।',
+
     validationMediaWidthUnderflow:
         '{{fileMainType}} बहुत छोटा है। न्यूनतम चौड़ाई {{minWidth}} {{minWidthUnit}} है।',
     validationMediaWidthOverflow:
@@ -189,6 +192,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         '{{fileMainType}} की ऊंचाई अमान्य है। ऊंचाई {{minHeight}} और {{maxHeight}} {{maxHeightUnit}} के बीच होनी चाहिए।',
+
+    validationMediaHeightMismatch:
+        '{{fileMainType}} की ऊंचाई अमान्य है। ऊंचाई {{maxHeight}} {{maxHeightUnit}} होनी चाहिए।',
 
     validationMediaHeightUnderflow:
         '{{fileMainType}} बहुत छोटा है। न्यूनतम ऊंचाई {{minHeight}} {{minHeightUnit}} है।',
@@ -198,11 +204,23 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         '{{fileMainType}} का रिज़ॉल्यूशन मान्य नहीं है। रिज़ॉल्यूशन {{minResolution}}MP और {{maxResolution}}MP के बीच होना चाहिए।',
 
+    validationMediaResolutionMismatch:
+        '{{fileMainType}} का रिज़ॉल्यूशन मान्य नहीं है। रिज़ॉल्यूशन {{maxResolution}}MP होना चाहिए।',
+
     validationMediaResolutionUnderflow:
         '{{fileMainType}} का रिज़ॉल्यूशन मान्य नहीं है। न्यूनतम रिज़ॉल्यूशन {{minResolution}}MP है।',
 
     validationMediaResolutionOverflow:
         '{{fileMainType}} का रिज़ॉल्यूशन मान्य नहीं है। अधिकतम रिज़ॉल्यूशन {{maxResolution}}MP है।',
+
+    validationMediaAspectRatioRangeMismatch:
+        '{{fileMainType}} का आस्पेक्ट अनुपात मान्य नहीं है। यह {{minAspectRatio}} और {{maxAspectRatio}} के बीच होना चाहिए।',
+    validationMediaAspectRatioMismatch:
+        '{{fileMainType}} का आस्पेक्ट अनुपात मान्य नहीं है। यह {{maxAspectRatio}} होना चाहिए।',
+    validationMediaAspectRatioUnderflow:
+        '{{fileMainType}} का आस्पेक्ट अनुपात मान्य नहीं है। न्यूनतम आस्पेक्ट अनुपात {{minAspectRatio}} है।',
+    validationMediaAspectRatioOverflow:
+        '{{fileMainType}} का आस्पेक्ट अनुपात मान्य नहीं है। अधिकतम आस्पेक्ट अनुपात {{maxAspectRatio}} है।',
 };
 
 export const validationListCount = {

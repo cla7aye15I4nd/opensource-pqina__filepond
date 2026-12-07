@@ -181,6 +181,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         '{{fileMainType}} genişliği geçersiz. Genişlik {{minWidth}} ile {{maxWidth}} {{maxWidthUnit}} arasında olmalıdır.',
 
+    validationMediaWidthMismatch:
+        '{{fileMainType}} genişliği geçersiz. Genişlik {{maxWidth}} {{maxWidthUnit}} olmalıdır.',
+
     validationMediaWidthUnderflow:
         '{{fileMainType}} çok küçük. Minimum genişlik {{minWidth}} {{minWidthUnit}}.',
     validationMediaWidthOverflow:
@@ -188,6 +191,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         '{{fileMainType}} yüksekliği geçersiz. Yükseklik {{minHeight}} ile {{maxHeight}} {{maxHeightUnit}} arasında olmalıdır.',
+
+    validationMediaHeightMismatch:
+        '{{fileMainType}} yüksekliği geçersiz. Yükseklik {{maxHeight}} {{maxHeightUnit}} olmalıdır.',
 
     validationMediaHeightUnderflow:
         '{{fileMainType}} çok küçük. Minimum yükseklik {{minHeight}} {{minHeightUnit}}.',
@@ -197,10 +203,22 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         '{{fileMainType}} çözünürlüğü geçersiz. {{minResolution}}MP - {{maxResolution}}MP aralığında olmalıdır.',
 
+    validationMediaResolutionMismatch:
+        '{{fileMainType}} çözünürlüğü geçersiz. Çözünürlük {{maxResolution}}MP olmalıdır.',
+
     validationMediaResolutionUnderflow:
         '{{fileMainType}} çözünürlüğü çok düşük. Minimum {{minResolution}}MP.',
     validationMediaResolutionOverflow:
         '{{fileMainType}} çözünürlüğü çok yüksek. Maksimum {{maxResolution}}MP.',
+
+    validationMediaAspectRatioRangeMismatch:
+        '{{fileMainType}} en-boy oranı geçersiz. En-boy oranı {{minAspectRatio}} ile {{maxAspectRatio}} arasında olmalıdır.',
+    validationMediaAspectRatioMismatch:
+        '{{fileMainType}} en-boy oranı geçersiz. En-boy oranı {{maxAspectRatio}} olmalıdır.',
+    validationMediaAspectRatioUnderflow:
+        '{{fileMainType}} en-boy oranı geçersiz. Minimum en-boy oranı {{minAspectRatio}}.',
+    validationMediaAspectRatioOverflow:
+        '{{fileMainType}} en-boy oranı geçersiz. Maksimum en-boy oranı {{maxAspectRatio}}.',
 };
 
 export const validationListCount = {

@@ -184,6 +184,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         'Šířka {{fileMainType}} není platná. Šířka musí být mezi {{minWidth}} a {{maxWidth}} {{maxWidthUnit}}.',
 
+    validationMediaWidthMismatch:
+        'Šířka {{fileMainType}} není platná. Šířka musí být {{maxWidth}} {{maxWidthUnit}}.',
+
     validationMediaWidthUnderflow:
         '{{fileMainType}} je příliš malý. Minimální šířka je {{minWidth}} {{minWidthUnit}}.',
     validationMediaWidthOverflow:
@@ -191,6 +194,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         'Výška {{fileMainType}} není platná. Výška musí být mezi {{minHeight}} a {{maxHeight}} {{maxHeightUnit}}.',
+
+    validationMediaHeightMismatch:
+        'Výška {{fileMainType}} není platná. Výška musí být {{maxHeight}} {{maxHeightUnit}}.',
 
     validationMediaHeightUnderflow:
         '{{fileMainType}} je příliš malý. Minimální výška je {{minHeight}} {{minHeightUnit}}.',
@@ -200,8 +206,19 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         'Rozlišení je neplatné. Musí být mezi {{minResolution}}MP a {{maxResolution}}MP.',
 
+    validationMediaResolutionMismatch:
+        'Rozlišení {{fileMainType}} není platné. Musí být {{maxResolution}}MP.',
+
     validationMediaResolutionUnderflow: 'Rozlišení je příliš nízké. Minimum {{minResolution}}MP.',
     validationMediaResolutionOverflow: 'Rozlišení je příliš vysoké. Maximum {{maxResolution}}MP.',
+    validationMediaAspectRatioRangeMismatch:
+        'Poměr stran {{fileMainType}} není platný. Musí být mezi {{minAspectRatio}} a {{maxAspectRatio}}.',
+    validationMediaAspectRatioMismatch:
+        'Poměr stran {{fileMainType}} není platný. Musí být {{maxAspectRatio}}.',
+    validationMediaAspectRatioUnderflow:
+        'Poměr stran {{fileMainType}} není platný. Minimální poměr stran je {{minAspectRatio}}.',
+    validationMediaAspectRatioOverflow:
+        'Poměr stran {{fileMainType}} není platný. Maximální poměr stran je {{maxAspectRatio}}.',
 };
 
 export const validationListCount = {

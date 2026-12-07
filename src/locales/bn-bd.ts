@@ -182,6 +182,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         '{{fileMainType}}-এর প্রস্থ সঠিক নয়। প্রস্থ {{minWidth}} থেকে {{maxWidth}} {{maxWidthUnit}}-এর মধ্যে হতে হবে।',
 
+    validationMediaWidthMismatch:
+        '{{fileMainType}}-এর প্রস্থ সঠিক নয়। প্রস্থ {{maxWidth}} {{maxWidthUnit}} হতে হবে।',
+
     validationMediaWidthUnderflow:
         '{{fileMainType}} খুব ছোট। ন্যূনতম প্রস্থ {{minWidth}} {{minWidthUnit}}।',
     validationMediaWidthOverflow:
@@ -189,6 +192,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         '{{fileMainType}}-এর উচ্চতা সঠিক নয়। উচ্চতা {{minHeight}} থেকে {{maxHeight}} {{maxHeightUnit}}-এর মধ্যে হতে হবে।',
+
+    validationMediaHeightMismatch:
+        '{{fileMainType}}-এর উচ্চতা সঠিক নয়। উচ্চতা {{maxHeight}} {{maxHeightUnit}} হতে হবে।',
 
     validationMediaHeightUnderflow:
         '{{fileMainType}} খুব ছোট। ন্যূনতম উচ্চতা {{minHeight}} {{minHeightUnit}}।',
@@ -198,8 +204,19 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         'রেজোলিউশন অকার্যকর। {{minResolution}}MP থেকে {{maxResolution}}MP এর মধ্যে হতে হবে।',
 
+    validationMediaResolutionMismatch:
+        '{{fileMainType}}-এর রেজোলিউশন সঠিক নয়। রেজোলিউশন {{maxResolution}}MP হতে হবে।',
+
     validationMediaResolutionUnderflow: 'রেজোলিউশন খুব কম। সর্বনিম্ন {{minResolution}}MP।',
     validationMediaResolutionOverflow: 'রেজোলিউশন খুব বেশি। সর্বোচ্চ {{maxResolution}}MP।',
+    validationMediaAspectRatioRangeMismatch:
+        '{{fileMainType}}-এর আকৃতির অনুপাত সঠিক নয়। অনুপাত {{minAspectRatio}} থেকে {{maxAspectRatio}}-এর মধ্যে হতে হবে।',
+    validationMediaAspectRatioMismatch:
+        '{{fileMainType}}-এর আকৃতির অনুপাত সঠিক নয়। অনুপাত {{maxAspectRatio}} হতে হবে।',
+    validationMediaAspectRatioUnderflow:
+        '{{fileMainType}}-এর আকৃতির অনুপাত সঠিক নয়। ন্যূনতম অনুপাত {{minAspectRatio}}।',
+    validationMediaAspectRatioOverflow:
+        '{{fileMainType}}-এর আকৃতির অনুপাত সঠিক নয়। সর্বোচ্চ অনুপাত {{maxAspectRatio}}।',
 };
 
 export const validationListCount = {

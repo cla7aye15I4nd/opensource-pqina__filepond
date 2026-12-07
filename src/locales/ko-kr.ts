@@ -183,6 +183,9 @@ export const validationMediaResolution = {
     validationMediaWidthRangeMismatch:
         '{{fileMainType}} 너비가 올바르지 않습니다. 너비는 {{minWidth}}에서 {{maxWidth}} {{maxWidthUnit}} 사이여야 합니다.',
 
+    validationMediaWidthMismatch:
+        '{{fileMainType}} 너비가 올바르지 않습니다. 너비는 {{maxWidth}} {{maxWidthUnit}}이어야 합니다.',
+
     validationMediaWidthUnderflow:
         '{{fileMainType}}이(가) 너무 작습니다. 최소 너비는 {{minWidth}} {{minWidthUnit}}입니다.',
     validationMediaWidthOverflow:
@@ -190,6 +193,9 @@ export const validationMediaResolution = {
 
     validationMediaHeightRangeMismatch:
         '{{fileMainType}} 높이가 올바르지 않습니다. 높이는 {{minHeight}}에서 {{maxHeight}} {{maxHeightUnit}} 사이여야 합니다.',
+
+    validationMediaHeightMismatch:
+        '{{fileMainType}} 높이가 올바르지 않습니다. 높이는 {{maxHeight}} {{maxHeightUnit}}이어야 합니다.',
 
     validationMediaHeightUnderflow:
         '{{fileMainType}}이(가) 너무 작습니다. 최소 높이는 {{minHeight}} {{minHeightUnit}}입니다.',
@@ -199,11 +205,23 @@ export const validationMediaResolution = {
     validationMediaResolutionRangeMismatch:
         '{{fileMainType}}의 해상도가 잘못되었습니다. 해상도는 {{minResolution}}MP에서 {{maxResolution}}MP 사이여야 합니다.',
 
+    validationMediaResolutionMismatch:
+        '{{fileMainType}}의 해상도가 잘못되었습니다. 해상도는 {{maxResolution}}MP여야 합니다.',
+
     validationMediaResolutionUnderflow:
         '{{fileMainType}}의 해상도가 잘못되었습니다. 최소 해상도는 {{minResolution}}MP입니다.',
 
     validationMediaResolutionOverflow:
         '{{fileMainType}}의 해상도가 잘못되었습니다. 최대 해상도는 {{maxResolution}}MP입니다.',
+
+    validationMediaAspectRatioRangeMismatch:
+        '{{fileMainType}}의 가로세로 비율이 올바르지 않습니다. 비율은 {{minAspectRatio}}에서 {{maxAspectRatio}} 사이여야 합니다.',
+    validationMediaAspectRatioMismatch:
+        '{{fileMainType}}의 가로세로 비율이 올바르지 않습니다. 비율은 {{maxAspectRatio}}여야 합니다.',
+    validationMediaAspectRatioUnderflow:
+        '{{fileMainType}}의 가로세로 비율이 올바르지 않습니다. 최소 비율은 {{minAspectRatio}}입니다.',
+    validationMediaAspectRatioOverflow:
+        '{{fileMainType}}의 가로세로 비율이 올바르지 않습니다. 최대 비율은 {{maxAspectRatio}}입니다.',
 };
 
 export const validationListCount = {

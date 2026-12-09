@@ -1,5 +1,9 @@
 # Changelog
 
+## 5.0.7
+
+- Fix issue where `Status` object was not exported, now exported from the `'filepond/extensions'` module.
+
 ## 5.0.6
 
 - Fix issue with reading SVG sizes and improve size reading performance.

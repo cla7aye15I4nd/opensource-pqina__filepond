@@ -31,7 +31,7 @@ import { stringReplaceVariables, statusToLabel, statusCodeToLocaleKey } from '..
 import { toCamelCase } from '../../utils/string.js';
 import { debounce } from '../../utils/debounce.js';
 import { dispatchCustomEvent } from '../../utils/dom.js';
-import { Status } from '../../common/status.js';
+import { Status } from '../../extensions/common/status.js';
 import { HTMLElementSafe } from '../../common/ssr.js';
 import { arrayRemoveFalsy, EMPTY_ARRAY } from '../../utils/array.js';
 import { createFilePondEntryTree } from './createFilePondEntryTree.js';

@@ -4,7 +4,7 @@ import type { PerceivedPerformanceOptions } from './common/createStoreExtension.
 import { createExtension } from './common/createExtension.js';
 import { didAbort } from '../utils/abort.js';
 import { isDataTransfer, isDirectoryEntry, isFileEntry } from '../utils/test.js';
-import { Status } from '../common/status.js';
+import { Status } from './common/status.js';
 import {
     dataTransferToFiles,
     readEntriesFromDataTransfer,

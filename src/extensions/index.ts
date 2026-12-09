@@ -25,6 +25,9 @@ export {
     type SourceExtensionOptions,
 } from './common/createSourceExtension.js';
 
+// common
+export { Status } from './common/status.js';
+
 // sources
 export { ClipboardSource } from './clipboard-source.js';
 export { DragDropSource } from './drag-drop-source.js';

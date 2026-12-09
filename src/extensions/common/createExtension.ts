@@ -4,7 +4,7 @@ import { isObject, isString } from '../../utils/test.js';
 
 import type { ExtensionManagerContext } from '../../core/extensionManager.js';
 import type { FilePondEntry, Progress } from '../../types/index.js';
-import { Status } from '../../common/status.js';
+import { Status } from './status.js';
 
 type EmptyObject = Record<PropertyKey, never>;
 

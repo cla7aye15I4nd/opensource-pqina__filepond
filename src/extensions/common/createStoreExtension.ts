@@ -4,8 +4,7 @@ import type { TaskFnOptions } from '../../core/taskScheduler.js';
 
 import { createExtension } from './createExtension.js';
 import { isBlob, isFile, isFileEntry, isNullOrUndefined } from '../../utils/test.js';
-import { Status } from '../../common/status.js';
-import { debounce } from '../../utils/debounce.js';
+import { Status } from './status.js';
 import { createPerceivedPerformanceProxy } from '../../common/perceivedPerformanceProxy.js';
 import { didAbort } from '../../utils/abort.js';
 

@@ -1,6 +1,6 @@
 import { createExtension } from './createExtension.js';
 import { isBlobOrFile, isFile, isFileEntry } from '../../utils/test.js';
-import { Status } from '../../common/status.js';
+import { Status } from './status.js';
 import { upperCaseFirstLetter } from '../../utils/string.js';
 
 import type { Extension, ExtensionContext, ExtensionOptions } from './createExtension.js';

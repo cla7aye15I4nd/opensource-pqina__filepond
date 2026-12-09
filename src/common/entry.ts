@@ -1,7 +1,7 @@
 import type { FilePondEntry } from '../types/index.js';
 import type { ExtensionState } from '../extensions/common/createExtension.js';
 import { getExtensionFromMimeType } from '../utils/file.js';
-import { Status } from './status.js';
+import { Status } from '../extensions/common/status.js';
 
 type MimeTypeMap = { [extension: string]: string };
 

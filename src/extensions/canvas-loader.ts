@@ -1,7 +1,7 @@
 import { createExtension } from './common/createExtension.js';
 import { isCanvas, isFile, isFileEntry } from '../utils/test.js';
 import { canvasToBlob } from '../utils/canvasToBlob.js';
-import { Status } from '../common/status.js';
+import { Status } from './common/status.js';
 import { blobToFile } from '../utils/file.js';
 import { getBasename, getExtension, getFilename } from '../common/entry.js';
 import type { FilePondEntry, FilePondFileEntry } from '../types/index.js';

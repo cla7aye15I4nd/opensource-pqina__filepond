@@ -9,7 +9,7 @@
     import { getAppContext } from '../../../../elements/FilePondEntryList/contexts/appContext.js';
     import { getEntryContext } from '../../../../elements/FilePondEntryList/contexts/entryContext.js';
     import { filesAreProbablyEqual } from '../../../../utils/file.js';
-    import { Status } from '../../../../common/status.js';
+    import { Status } from '../../../../extensions/common/status.js';
     import BitmapRenderer from './components/BitmapRenderer.svelte';
 
     let {

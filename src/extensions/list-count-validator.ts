@@ -1,5 +1,5 @@
 import type { FilePondEntry } from '../types/index.js';
-import { Status } from '../common/status.js';
+import { Status } from './common/status.js';
 import { createExtension } from './common/createExtension.js';
 
 export interface ListCountValidatorOptions {

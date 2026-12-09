@@ -1,4 +1,4 @@
-import type { FilePondEntry, FilePondFileEntry } from '../types/index.js';
+import type { FilePondEntry } from '../types/index.js';
 import { isFile, isFileEntry } from '../utils/test.js';
 import { createExtension } from './common/createExtension.js';
 

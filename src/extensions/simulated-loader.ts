@@ -4,7 +4,7 @@ import type { TaskFnOptions } from '../core/taskScheduler.js';
 import { createProgressEvent } from '../utils/xhr.js';
 import { isString, isBlobOrFile, isNumber, isFileEntry } from '../utils/test.js';
 import { createExtension } from './common/createExtension.js';
-import { Status } from '../common/status.js';
+import { Status } from './common/status.js';
 import { sleep } from '../utils/sleep.js';
 import { log } from '../common/console.js';
 

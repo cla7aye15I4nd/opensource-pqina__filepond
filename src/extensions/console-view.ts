@@ -1,7 +1,7 @@
 import { createExtension } from './common/createExtension.js';
 import { bytesToNaturalFileSize } from '../utils/file.js';
 import { isDirectoryEntry, isNumber } from '../utils/test.js';
-import { Status } from '../common/status.js';
+import { Status } from './common/status.js';
 import { clamp } from '../utils/math.js';
 import { arrayRemoveFalsy } from '../utils/array.js';
 import { clear, log } from '../common/console.js';

@@ -2,7 +2,7 @@ import type { FilePondEntry, FilePondFileEntry } from '../types/index.js';
 import { createExtension } from './common/createExtension.js';
 import { isBlob, isFile, isFileEntry } from '../utils/test.js';
 import { blobToFile } from '../utils/file.js';
-import { Status } from '../common/status.js';
+import { Status } from './common/status.js';
 import { getBasename, getExtension, getFilename } from '../common/entry.js';
 
 export interface BlobLoaderOptions {

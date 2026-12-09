@@ -6,7 +6,7 @@ import {
     naturalFileSizeToBytes,
 } from '../utils/file.js';
 import { flattenTree } from '../utils/tree.js';
-import { Status } from '../common/status.js';
+import { Status } from './common/status.js';
 import { isBlobOrFile } from '../utils/test.js';
 
 export interface ListSizeValidatorOptions {

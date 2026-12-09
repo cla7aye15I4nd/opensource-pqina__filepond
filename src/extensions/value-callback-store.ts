@@ -4,7 +4,7 @@ import { noop } from '../utils/placeholder.js';
 import { isFile, isFileEntry } from '../utils/test.js';
 import { createExtension } from './common/createExtension.js';
 import { arrayItemsEqual, arrayRemoveFalsy } from '../utils/array.js';
-import { Status } from '../common/status.js';
+import { Status } from './common/status.js';
 import { debounce } from '../utils/debounce.js';
 
 export interface ValueCallbackStoreOptions {

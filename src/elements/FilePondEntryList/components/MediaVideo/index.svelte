@@ -9,7 +9,7 @@
     import { createObjectURL } from '../../../../utils/objectURL.js';
     import { getAppContext } from '../../../../elements/FilePondEntryList/contexts/appContext.js';
     import { getEntryContext } from '../../../../elements/FilePondEntryList/contexts/entryContext.js';
-    import { Status } from '../../../../common/status.js';
+    import { Status } from '../../../../extensions/common/status.js';
     import { supportsRequestVideoFrameCallback } from '../../../../utils/support.js';
 
     let {

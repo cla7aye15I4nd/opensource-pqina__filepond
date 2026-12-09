@@ -10,7 +10,7 @@ import {
     isNullOrUndefined,
 } from '../../utils/test.js';
 import { cloneFile, cloneFileWithOptions } from '../../utils/file.js';
-import { Status } from '../../common/status.js';
+import { Status } from './status.js';
 import { didAbort } from '../../utils/abort.js';
 import type { TaskFnOptions } from '../../core/taskScheduler.js';
 

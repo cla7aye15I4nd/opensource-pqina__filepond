@@ -162,7 +162,7 @@ export type EntryOrigin = 'api' | 'input' | 'drop' | 'clipboard' | 'remote';
 /**
  * Hello World
  */
-interface FilePondEntryBase {
+export interface FilePondEntryBase {
     /** Unique id for this entry */
     id: string;
 
@@ -201,9 +201,6 @@ export interface FilePondFileEntry extends FilePondEntryBase {
 
     /** Current File object read from `.src` */
     file?: File;
-
-    /** Original file object should the `.file` read from `.src` have been transformed */
-    fileOriginal?: File;
 
     /** Type to use, automatically copied from `.file` when it's updated */
     type?: string;

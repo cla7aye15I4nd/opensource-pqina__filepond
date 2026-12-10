@@ -41,6 +41,14 @@ Wrap an `<input type="file">` with the `<file-pond>` custom element and then reg
 </script>
 ```
 
+## Need Image Editing With That?
+
+**Pintura is the modern JavaScript Image Editor** that you're looking for. Pintura supports setting **crop aspect ratios**, **resizing**, **rotating**, **cropping**, and **flipping** images. Extend with image annotation, color adjustment, frames, color filters, and much more. Above all, it integrates beautifully with FilePond.
+
+[Learn more about Pintura](https://pqina.nl/pintura/?ref=filepond-v5-readme)
+
+[<img src="https://github.com/pqina/filepond-github-assets/blob/master/filepond-animation-01.gif?raw=true" width="370" alt=""/>](https://pqina.nl/filepond/)
+
 ## Integrating FilePond With a Framework
 
 When integrating with a framework like React, Svelte, Vue, or Angular we can use the `<file-pond>` custom element as if it were a Component.
